@@ -1,8 +1,8 @@
 class Runtool < Formula
   desc "A.K.A. run - the bridge between human and AI tooling"
   homepage "https://github.com/nihilok/run"
-  url "https://github.com/nihilok/run/archive/refs/tags/v0.8.1.tar.gz"
-  sha256 "9357c62181fbeeca486bd71a71bad59e9985321aa91fde6e0c8c38ba80bd4901"
+  url "https://github.com/nihilok/run/archive/refs/tags/v0.8.2.tar.gz"
+  sha256 "2ba697fa3b111ddd75a8b8f34a219ab03d7852afcf1bd036196b279002163c0e"
   license "MIT"
   head "https://github.com/nihilok/run.git", branch: "main"
 
